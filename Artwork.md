@@ -164,6 +164,7 @@
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-galaxy-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-galaxy-keyart.jpg)
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-infiltrator.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-infiltrator.jpg)
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass-effect-keyart.jpg)
+[![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass2-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass2-keyart.jpg)
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass3-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/mass3-keyart.jpg)
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/me-and-my-katamari-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/me-and-my-katamari-keyart.jpg)
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/medal-of-honor-airborne.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/medal-of-honor-airborne.jpg)
