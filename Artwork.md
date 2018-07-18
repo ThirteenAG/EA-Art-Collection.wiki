@@ -18,6 +18,7 @@
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battlefield-hardline-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battlefield-hardline-key-art.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battlefield-vietnam-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battlefield-vietnam-keyart.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battleship-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/battleship-keyart.jpg) 
+[![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-1-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-1-key-art.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-3-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-3-key-art.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-blitz-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-blitz-key-art.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-stars-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/bejeweled-stars-key-art.jpg) 
