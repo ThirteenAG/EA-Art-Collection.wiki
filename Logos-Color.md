@@ -245,6 +245,7 @@
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfl-street-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfl-street-logo.png) 
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfl-tour-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfl-tour-logo.png) 
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-carbon-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-carbon-logo.png) 
+[![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-carbon-own-the-city-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-carbon-own-the-city-logo.png) 
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-hot-pursuit-2-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-hot-pursuit-2-logo.png) 
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-hot-pursuit-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-hot-pursuit-logo.png) 
 [![](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-logo.png.adapt.crop1x1.100p.jpg)](https://media.contentapi.ea.com/content/dam/gin/common/logos/nfs-logo.png) 
