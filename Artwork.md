@@ -382,7 +382,6 @@
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/outernauts-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/outernauts-keyart.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/peggle-2-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/peggle-2-keyart.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/peggle-blast-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/peggle-blast-keyart.jpg) 
-[![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pga-tour-98-key-art.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pga-tour-98-key-art.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pga-tour-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pga-tour-keyart.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pictureka-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/pictureka-keyart.jpg) 
 [![](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/plants-vs-zombies-2-keyart.jpg.adapt.crop1x1.300p.jpg)](https://media.contentapi.ea.com/content/dam/gin/images/2017/01/plants-vs-zombies-2-keyart.jpg) 
